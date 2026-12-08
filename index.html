@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bane's Frosting · Venezuelan Bakery in Chicago · Tortas personalizadas</title>
-<meta name="description" content="Bane's Frosting: tortas personalizadas, cupcakes y postres venezolanos en Chicago. Pedidos y cotizaciones por WhatsApp. Delivery y pickup.">
-<meta property="og:title" content="Bane's Frosting · Venezuelan Bakery in Chicago">
+<title>Bane's Frosting · Latin Bakery &amp; Cakes in Chicago · Tortas personalizadas</title>
+<meta name="description" content="Bane's Frosting: tortas personalizadas, cupcakes y postres latinos en Chicago. Pedidos y cotizaciones por WhatsApp. Delivery y pickup.">
+<meta property="og:title" content="Bane's Frosting · Latin Bakery &amp; Cakes in Chicago">
 <meta property="og:description" content="Tortas personalizadas, cupcakes y postres hechos con amor. Pedidos por WhatsApp · Delivery y pickup en Chicago.">
 <meta property="og:image" content="img/hero.jpg">
 <link rel="icon" href="img/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=9">
+<link rel="stylesheet" href="styles.css?v=14">
 </head>
 <body>
 <a class="skip" href="#main">Ir al contenido</a>
@@ -28,13 +28,29 @@
 </header>
 
 <main id="main">
-<section class="hero" id="inicio">
-  <div class="hero-media"><img class="hero-img" src="img/hero.jpg" alt="Torta rosada de cumpleaños con corona dorada y topper Happy Birthday, hecha por Bane's Frosting" width="1600" height="800"></div>
-  <div class="hero-veil"></div>
-  <div class="hero-copy">
-    <p class="eyebrow">Venezuelan bakery · Chicago</p>
+<section class="hero-c" id="inicio">
+  <!-- Carrusel del header: para cambiar fotos, edita/añade un <img class="hc-slide"> y su botón .hc-dot -->
+  <div class="hc-stage" role="region" aria-roledescription="carrusel" aria-label="Nuestros pasteles más icónicos">
+    <div class="hc-slides">
+      <img class="hc-slide is-active hc-pos-right" src="img/hero.jpg" alt="Torta rosada de cumpleaños con corona dorada y topper Happy Birthday, hecha por Bane's Frosting">
+      <img class="hc-slide" src="img/hero-corona-dorada.jpg" alt="Torta rosada con perlas, esferas y corona dorada de cristales, hecha por Bane's Frosting" loading="lazy" aria-hidden="true">
+      <img class="hc-slide" src="img/hero-corona-plateada.jpg" alt="Torta blanca de pétalos de buttercream con corona plateada y velas doradas, hecha por Bane's Frosting" loading="lazy" aria-hidden="true">
+      <img class="hc-slide hc-nozoom" src="img/hero-sirena.jpg" alt="Torta de sirena en degradé azul y rosa con colas, estrellas de mar y conchas, hecha por Bane's Frosting" loading="lazy" aria-hidden="true">
+    </div>
+    <div class="hc-controls">
+      <div class="hc-dots">
+        <button type="button" class="hc-dot is-active" aria-label="Ver pastel 1 de 4" aria-current="true"></button>
+        <button type="button" class="hc-dot" aria-label="Ver pastel 2 de 4"></button>
+        <button type="button" class="hc-dot" aria-label="Ver pastel 3 de 4"></button>
+        <button type="button" class="hc-dot" aria-label="Ver pastel 4 de 4"></button>
+      </div>
+      <button type="button" class="hc-pause" aria-label="Pausar carrusel"><span aria-hidden="true">❚❚</span></button>
+    </div>
+  </div>
+  <div class="hc-copy">
+    <p class="eyebrow">Latin Bakery &amp; Cakes · Chicago</p>
     <h1>Endulzando cada <em>momento</em></h1>
-    <p class="lead">Tortas personalizadas, cupcakes y postres hechos a mano, con amor venezolano, para tus celebraciones más especiales.</p>
+    <p class="lead">Tortas personalizadas, cupcakes y postres hechos a mano, con amor latino, para tus celebraciones más especiales.</p>
     <div class="cta-row">
       <a class="btn" href="https://wa.me/13124021505?text=Hola%20Bane%27s%20Frosting%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener">Haz tu pedido</a>
       <a class="btn btn-ghost" href="#momentos">Ver momentos</a>
@@ -49,7 +65,7 @@
   <div class="cards cards-3">
     <article class="card"><img src="img/momento-tortas.jpg" alt="Torta blanca de volantes con frambuesas y topper dorado Happy Birthday" loading="lazy" width="1200" height="900"><div class="card-body"><h3>Tortas personalizadas</h3><p>Diseñadas a tu medida para cumpleaños, bodas y celebraciones especiales.</p><a href="https://wa.me/13124021505?text=Hola%2C%20quiero%20cotizar%20una%20torta%20personalizada" target="_blank" rel="noopener">Cotizar torta →</a></div></article>
     <article class="card"><img src="img/momento-postres.jpg" alt="Cupcakes de blueberry con crumble y frosting" loading="lazy" width="1200" height="900"><div class="card-body"><h3>Postres y cupcakes</h3><p>Cupcakes, postres en vaso y dulces para mesas de postres.</p><a href="https://wa.me/13124021505?text=Hola%2C%20quiero%20cotizar%20postres%20y%20cupcakes" target="_blank" rel="noopener">Cotizar postres →</a></div></article>
-    <article class="card"><img src="img/momento-bocados.jpg" alt="Bandeja de cachitos venezolanos de jamón y queso" loading="lazy" width="1200" height="900"><div class="card-body"><h3>Bocados venezolanos</h3><p>Cachitos, tequeños y pasapalos venezolanos para tus eventos.</p><a href="https://wa.me/13124021505?text=Hola%2C%20quiero%20cotizar%20bocados%20venezolanos" target="_blank" rel="noopener">Cotizar bocados →</a></div></article>
+    <article class="card"><img src="img/momento-bocados.jpg" alt="Bandeja de cachitos de jamón y queso" loading="lazy" width="1200" height="900"><div class="card-body"><h3>Bocados latinos</h3><p>Cachitos, tequeños y pasapalos para tus eventos.</p><a href="https://wa.me/13124021505?text=Hola%2C%20quiero%20cotizar%20bocados%20latinos" target="_blank" rel="noopener">Cotizar bocados →</a></div></article>
   </div>
   <div class="topper-cta">
     <p class="topper-lead">¿Sabías que también hacemos cake toppers personalizados?</p>
@@ -120,7 +136,7 @@
     <div>
       <p class="eyebrow">Conoce a Bane</p>
       <h2>Hola, soy Bane</h2>
-      <p class="quote">“Como repostera venezolana, pongo el corazón en cada torta y postre que hago. Hornear es mi manera de compartir alegría, unir a la gente y hacer tus momentos especiales un poquito más dulces.”</p>
+      <p class="quote">“Como repostera latina, pongo el corazón en cada torta y postre que hago. Hornear es mi manera de compartir alegría, unir a la gente y hacer tus momentos especiales un poquito más dulces.”</p>
       <p class="sig">— Bane · Bane's Frosting, Chicago</p>
     </div>
   </div>
@@ -144,7 +160,7 @@
 <footer class="footer">
   <div>
     <img src="img/logo.jpg" alt="Logo Bane's Frosting" width="56" height="56">
-    <p><strong>Bane's Frosting</strong><br>Venezuelan bakery · Chicago, IL<br>Delivery &amp; Pickup</p>
+    <p><strong>Bane's Frosting</strong><br>Latin Bakery &amp; Cakes · Chicago, IL<br>Delivery &amp; Pickup</p>
   </div>
   <div>
     <div class="footer-social"><a class="social-icon" href="https://www.instagram.com/banesfrosting/" target="_blank" rel="noopener" aria-label="Instagram de Bane's Frosting"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.2"/></g><circle cx="17.4" cy="6.6" r="1.25" fill="currentColor"/></svg></a><a class="social-icon" href="https://wa.me/13124021505" target="_blank" rel="noopener" aria-label="WhatsApp de Bane's Frosting"><svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16 3C8.8 3 3 8.8 3 16c0 2.4.6 4.6 1.8 6.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.8-2.1-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.1 1.3 3.4c.2.2 2.3 3.5 5.6 4.9 2.8 1.1 3.3.9 3.9.8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5l-.6-.3z"/></svg></a></div>
@@ -152,6 +168,6 @@
   <p class="copy">© 2026 Bane's Frosting · Diseño: Stephany Díaz</p>
 </footer>
 <a class="wa-float" href="https://wa.me/13124021505?text=Hola%20Bane%27s%20Frosting" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="#fff" d="M16 3C8.8 3 3 8.8 3 16c0 2.4.6 4.6 1.8 6.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.8-2.1-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.1 1.3 3.4c.2.2 2.3 3.5 5.6 4.9 2.8 1.1 3.3.9 3.9.8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5l-.6-.3z"/></svg></a>
-<script src="script.js"></script>
+<script src="script.js?v=11"></script>
 </body>
 </html>
