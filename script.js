@@ -31,7 +31,7 @@
   var stage=document.querySelector('.hc-stage');
   if(!stage) return;
   var slides=stage.querySelectorAll('.hc-slide'),dots=stage.querySelectorAll('.hc-dot'),
-      name=stage.querySelector('.hc-name'),pauseBtn=stage.querySelector('.hc-pause');
+      pauseBtn=stage.querySelector('.hc-pause');
   var i=0,timer=null,userPaused=window.matchMedia('(prefers-reduced-motion: reduce)').matches,hover=false,DELAY=5000;
   function show(n){
     slides[i].classList.remove('is-active');slides[i].setAttribute('aria-hidden','true');
@@ -39,7 +39,6 @@
     i=(n+slides.length)%slides.length;
     slides[i].classList.add('is-active');slides[i].removeAttribute('aria-hidden');
     dots[i].classList.add('is-active');dots[i].setAttribute('aria-current','true');
-    name.textContent=slides[i].getAttribute('data-name');
   }
   function stop(){clearInterval(timer);timer=null;}
   function start(){stop();if(!userPaused&&!hover&&!document.hidden)timer=setInterval(function(){show(i+1);},DELAY);}
