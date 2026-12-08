@@ -11,7 +11,7 @@
 <link rel="icon" href="img/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=9">
+<link rel="stylesheet" href="styles.css?v=10">
 </head>
 <body>
 <a class="skip" href="#main">Ir al contenido</a>
@@ -28,10 +28,8 @@
 </header>
 
 <main id="main">
-<section class="hero" id="inicio">
-  <div class="hero-media"><img class="hero-img" src="img/hero.jpg" alt="Torta rosada de cumpleaños con corona dorada y topper Happy Birthday, hecha por Bane's Frosting" width="1600" height="800"></div>
-  <div class="hero-veil"></div>
-  <div class="hero-copy">
+<section class="hero-c" id="inicio">
+  <div class="hc-copy">
     <p class="eyebrow">Venezuelan bakery · Chicago</p>
     <h1>Endulzando cada <em>momento</em></h1>
     <p class="lead">Tortas personalizadas, cupcakes y postres hechos a mano, con amor venezolano, para tus celebraciones más especiales.</p>
@@ -40,6 +38,37 @@
       <a class="btn btn-ghost" href="#momentos">Ver momentos</a>
     </div>
     <p class="hero-note">Delivery · Pickup · Chicago</p>
+  </div>
+  <!-- Carrusel de pasteles icónicos: para cambiar fotos, edita/añade un <figure class="hc-slide"> y su botón .hc-dot -->
+  <div class="hc-stage" role="region" aria-roledescription="carrusel" aria-label="Nuestros pasteles más icónicos">
+    <div class="hc-frame">
+      <figure class="hc-slide is-active" data-name="Torta Corona Rosa">
+        <img src="img/hero.jpg" alt="Torta rosada de cumpleaños con corona dorada, hecha por Bane's Frosting" style="object-position:78% 0">
+      </figure>
+      <figure class="hc-slide" data-name="Birthday Queen" aria-hidden="true">
+        <img src="img/cake1.jpg" alt="Torta rosada Birthday Queen con mariposas y volantes, hecha por Bane's Frosting" style="object-position:center 60%" loading="lazy">
+      </figure>
+      <figure class="hc-slide" data-name="Ositos y globos" aria-hidden="true">
+        <img src="img/cake2.jpg" alt="Torta de baby shower con ositos, nubes y globos, hecha por Bane's Frosting" style="object-position:center 40%" loading="lazy">
+      </figure>
+      <figure class="hc-slide" data-name="Volantes y frambuesas" aria-hidden="true">
+        <img src="img/momento-tortas.jpg" alt="Torta blanca de volantes con frambuesas y topper dorado, hecha por Bane's Frosting" style="object-position:center" loading="lazy">
+      </figure>
+      <figure class="hc-slide" data-name="Torta temática" aria-hidden="true">
+        <img src="img/cake5.jpg" alt="Bane decorando una torta temática de Corona, hecha por Bane's Frosting" style="object-position:center 55%" loading="lazy">
+      </figure>
+    </div>
+    <div class="hc-bar">
+      <p class="hc-caption"><span class="hc-kicker">Nuestros icónicos</span><span class="hc-name" aria-live="polite">Torta Corona Rosa</span></p>
+      <div class="hc-dots">
+        <button type="button" class="hc-dot is-active" aria-label="Ver pastel 1: Torta Corona Rosa" aria-current="true"></button>
+        <button type="button" class="hc-dot" aria-label="Ver pastel 2: Birthday Queen"></button>
+        <button type="button" class="hc-dot" aria-label="Ver pastel 3: Ositos y globos"></button>
+        <button type="button" class="hc-dot" aria-label="Ver pastel 4: Volantes y frambuesas"></button>
+        <button type="button" class="hc-dot" aria-label="Ver pastel 5: Torta temática"></button>
+      </div>
+      <button type="button" class="hc-pause" aria-label="Pausar carrusel"><span aria-hidden="true">❚❚</span></button>
+    </div>
   </div>
 </section>
 
@@ -152,6 +181,6 @@
   <p class="copy">© 2026 Bane's Frosting · Diseño: Stephany Díaz</p>
 </footer>
 <a class="wa-float" href="https://wa.me/13124021505?text=Hola%20Bane%27s%20Frosting" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="#fff" d="M16 3C8.8 3 3 8.8 3 16c0 2.4.6 4.6 1.8 6.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.8-2.1-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.1 1.3 3.4c.2.2 2.3 3.5 5.6 4.9 2.8 1.1 3.3.9 3.9.8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5l-.6-.3z"/></svg></a>
-<script src="script.js"></script>
+<script src="script.js?v=10"></script>
 </body>
 </html>
