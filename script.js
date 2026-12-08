@@ -26,13 +26,13 @@
   });
 })();
 
-// v6: header carousel — cambia de pastel cada 5 s; pausa al pasar el mouse, con el botón o si la pestaña no está visible.
+// v6: header carousel — cambia de pastel cada 5 s; se pausa solo con el botón o si la pestaña no está visible.
 (function(){
   var stage=document.querySelector('.hc-stage');
   if(!stage) return;
   var slides=stage.querySelectorAll('.hc-slide'),dots=stage.querySelectorAll('.hc-dot'),
       pauseBtn=stage.querySelector('.hc-pause');
-  var i=0,timer=null,userPaused=window.matchMedia('(prefers-reduced-motion: reduce)').matches,hover=false,DELAY=5000;
+  var i=0,timer=null,userPaused=false,DELAY=5000;
   function show(n){
     slides[i].classList.remove('is-active');slides[i].setAttribute('aria-hidden','true');
     dots[i].classList.remove('is-active');dots[i].removeAttribute('aria-current');
@@ -41,12 +41,10 @@
     dots[i].classList.add('is-active');dots[i].setAttribute('aria-current','true');
   }
   function stop(){clearInterval(timer);timer=null;}
-  function start(){stop();if(!userPaused&&!hover&&!document.hidden)timer=setInterval(function(){show(i+1);},DELAY);}
+  function start(){stop();if(!userPaused&&!document.hidden)timer=setInterval(function(){show(i+1);},DELAY);}
   function syncBtn(){pauseBtn.classList.toggle('is-paused',userPaused);pauseBtn.setAttribute('aria-label',userPaused?'Reanudar carrusel':'Pausar carrusel');pauseBtn.firstElementChild.textContent=userPaused?'▶':'❚❚';}
   dots.forEach(function(d,n){d.addEventListener('click',function(){show(n);start();});});
   pauseBtn.addEventListener('click',function(){userPaused=!userPaused;syncBtn();start();});
-  stage.addEventListener('mouseenter',function(){hover=true;stop();});
-  stage.addEventListener('mouseleave',function(){hover=false;start();});
   document.addEventListener('visibilitychange',start);
   // deslizar con el dedo en el celular
   var x0=null;
