@@ -54,3 +54,17 @@
   stage.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40){show(i+(dx<0?1:-1));start();}x0=null;});
   syncBtn();start();
 })();
+
+// v7: video "Conoce a Bane" — si el navegador bloquea la reproducción automática
+// (p. ej. iPhone en modo de bajo consumo), muestra los controles para poder darle play.
+(function(){
+  var v=document.querySelector('.about-video');
+  if(!v) return;
+  function fallback(){ v.setAttribute('controls',''); }
+  function tryPlay(){ var p=v.play(); if(p&&p.catch) p.catch(fallback); }
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting) tryPlay(); else if(!v.hasAttribute('controls')) v.pause(); }); },{threshold:.25}).observe(v);
+  } else { tryPlay(); }
+  v.addEventListener('click',function(){ if(v.hasAttribute('controls')) return; v.paused?tryPlay():v.pause(); });
+  v.addEventListener('error',fallback);
+})();
